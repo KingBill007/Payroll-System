@@ -50,3 +50,64 @@ exports.RunPayroll = async (req, res) => {
         })
     }
 }
+//get all payrollperiods
+exports.getpayrollPeriods = async (req, res) => {
+    try{
+        const [result] = await pool.query(
+            `
+            select * from payroll_periods
+            `
+        )
+        res.status(200).json({
+            success: true,
+            message: result
+        })
+    }catch(err){
+        res.status(500).json({
+            success: false,
+            message: err.message
+        })
+    }
+}
+//get the payroll for a payroll period
+exports.getPayrollRun = async (req, res) => {
+    const periodId = req.params.periodId
+    try{
+        const [result] = await pool.query(
+            `
+            select * from payroll_runs
+            where payrollPeriodId = ?
+            `,[periodId]
+        )
+        res.status(200).json({
+            success: true,
+            message: result
+        })
+    }catch(err){
+        res.status(500).json({
+            success: false,
+            message: err.message
+        })
+    }
+}
+//get the payroll records for a payroll Run
+exports.getPayrollRecords = async (req, res) => {
+    const payrollRunId = req.params.payrollRunId
+    try{
+        const [result] = await pool.query(
+            `
+            select * from payroll_records
+            where payrollRunId = ?
+            `,[payrollRunId]
+        )
+        res.status(200).json({
+            success: true,
+            message: result
+        })
+    }catch(err){
+        res.status(500).json({
+            success: false,
+            message: err.message
+        })
+    }
+}
