@@ -15,14 +15,25 @@ async function calculateuserAllw(userid) {
             employees.notchId,
             salarygrade.name as salarygradeName
         from employees 
-        join salarygrade
+        left join salarygrade
         on employees.salaryGradeId = salarygrade.id
         where employees.id = ?
         `,[userid]
     );
-
     //users salary grade id
     const usersGradeId = user[0].salaryGradeId;
+
+    //if user isnt assigned to a salary grade then no allowance return 0
+    if(!usersGradeId){
+        // console.log('no salary grade')
+            return {
+            id: user[0].id,
+            first_name: user[0].first_name,
+            last_name: user[0].last_name,
+            email: user[0].email,
+            allowance: 0
+        }
+    }
     
     //get all the allowances associated with his grade
     const [gradeAllowances] = await pool.query(
@@ -32,11 +43,17 @@ async function calculateuserAllw(userid) {
         where id = ? 
         `,[usersGradeId]
     );
-    // console.log('gradeAllowances:', gradeAllowances)
+    //console.log('gradeAllowances:', gradeAllowances)
     
     // if the user doesnt have any grade Allowances return 0
     if(gradeAllowances.length<1){
-        return 0;
+        return {
+            id: user[0].id,
+            first_name: user[0].first_name,
+            last_name: user[0].last_name,
+            email: user[0].email,
+            allowance: 0
+        }
     }
     
     //users allowance types ids in array form

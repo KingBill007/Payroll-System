@@ -15,11 +15,14 @@ async function getUserSalary(userid, notchid) {
             where employees.id = ?
             `,[userid]
         );
-        // console.log('user:', user)
+        // console.log('user:',userid, user)
         notchID = user[0].notchId
     }
     
-
+    if(!notchID){
+        // console.log('no notch id')
+        return 0
+    }
 
     // Actual Salary
     const [getSalary] = await pool.query(

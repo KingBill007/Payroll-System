@@ -5,17 +5,16 @@ const calculateuserDeductions = require('./calculateUserDeduction')
 const calculateuserPF = require('./calculateUserPF')
 const getUserTaxRelief = require('./getUserTaxRelief')
 
-async function calculateUserChargeableIncome(userid,period) {
-    //Additions
-    const salary = await getUserSalary(userid)    
-    const user = await calculateUserAllowance(userid)
-    const allowance = user.allowance
-    const grossEarnings = salary + allowance
+async function calculateUserChargeableIncome(userid,period) { 
+    //Additions 
+    const salary = await getUserSalary(userid) 
+    const user = await calculateUserAllowance(userid) 
+    const allowance = user.allowance 
+    const grossEarnings = salary + allowance 
     
     
     //Deductions
     const deductions = await calculateuserDeductions(userid)
-    
     const providentFund = await calculateuserPF(userid)
     const userprovidentFund = providentFund.employeePF
     

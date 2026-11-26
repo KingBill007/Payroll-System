@@ -9,11 +9,14 @@ async function calculateuserDeductions(userid) {
             employees.notchId,
             salarygrade.name as salarygradeName
         from employees 
-        join salarygrade
+        left join salarygrade
         on employees.salaryGradeId = salarygrade.id
         where employees.id = ?
         `,[userid]
     );
+
+    //if either salaryGradeId or notchId or salarygradeName is NULL return 0 because user has no salary
+    if(!user[0].salaryGradeId || !user[0].notchId){return 0}
 
     //users salary grade id
     const usersGradeId = user[0].salaryGradeId;

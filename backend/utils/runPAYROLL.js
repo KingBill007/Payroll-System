@@ -6,7 +6,7 @@ const roundMoney = require('./roundMoney')
 async function runPayroll(periodId) {
     const [getusers] = await pool.query( `select id from employees` )
     const usersIdArray = getusers.map((item)=>item.id)
-    // console.log('period id: ',periodId)
+    console.log('usersIdArray: ',usersIdArray)
 
     //get your period data
     const [perioddata] = await pool.query(
