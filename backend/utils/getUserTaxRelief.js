@@ -2,8 +2,8 @@ const pool = require("../db");
 
 async function getUserTaxRelief(userid, period) {
 
-    const startDate = new Date(period.startDate)
-    const endDate = new Date(period.endDate)
+    const startDate = new Date(period.startDate);
+    const endDate = new Date(period.endDate);
     const startYear = startDate.getUTCFullYear();
     const endYear = endDate.getUTCFullYear();
 
