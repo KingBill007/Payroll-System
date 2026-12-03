@@ -12,6 +12,8 @@ router.get("/payrollperiods", payrollController.getpayrollPeriods);
 router.get("/payrollRuns/:periodId", payrollController.getPayrollRun);
 //get the payroll records for a payroll Run
 router.get("/payrollRecords/:payrollRunId", payrollController.getPayrollRecords);
+//Generate Excel Payroll Report for payroll records
+router.get("/exportRecords/:payrollRunId", payrollController.exportRecords);
 
 
 module.exports = router;
