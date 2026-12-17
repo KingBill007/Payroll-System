@@ -1,0 +1,43 @@
+.users-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.users-toolbar__search {
+  width: 320px;
+  max-width: 100%;
+}
+
+.users-toolbar__search-icon {
+  color: var(--color-on-surface-variant);
+}
+
+.users-toolbar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.users-toolbar__count {
+  color: var(--color-on-surface-variant);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .users-toolbar {
+    align-items: stretch;
+  }
+
+  .users-toolbar__search {
+    width: 100%;
+  }
+
+  .users-toolbar__actions {
+    justify-content: space-between;
+  }
+}

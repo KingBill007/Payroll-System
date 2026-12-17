@@ -1,0 +1,31 @@
+.detail-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.detail-field__label {
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.detail-field__value {
+  color: var(--color-on-surface);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.detail-field__value--mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.detail-field__value--primary {
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}

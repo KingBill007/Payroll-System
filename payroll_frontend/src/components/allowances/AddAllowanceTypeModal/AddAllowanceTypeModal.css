@@ -1,0 +1,67 @@
+.add-allowance-modal__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-right: 24px;
+}
+
+.add-allowance-modal__title {
+  color: var(--color-on-surface);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.add-allowance-modal__subtitle {
+  color: var(--color-on-surface-variant);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.add-allowance-modal__grid {
+  display: grid;
+  gap: 16px;
+}
+
+.add-allowance-modal__grid + .add-allowance-modal__grid {
+  margin-top: 16px;
+}
+
+.add-allowance-modal__grid--identity {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+
+.add-allowance-modal__grid--rules,
+.add-allowance-modal__grid--bounds {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.add-allowance-modal__grid .ant-form-item {
+  margin-bottom: 0;
+}
+
+.add-allowance-modal__number {
+  width: 100%;
+}
+
+.add-allowance-modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.add-allowance-modal__footer .ant-btn {
+  min-width: 96px;
+}
+
+@media (max-width: 560px) {
+  .add-allowance-modal__grid--identity,
+  .add-allowance-modal__grid--rules,
+  .add-allowance-modal__grid--bounds {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,109 @@
+.salary-grades {
+  overflow: hidden;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.salary-grades__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--color-surface-container-low);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.salary-grades__title {
+  color: var(--color-on-surface);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.salary-grades__hint {
+  color: var(--color-on-surface-variant);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.salary-grades__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.salary-grades__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  background: transparent;
+  color: var(--color-on-surface);
+  border: 0;
+  border-top: 1px solid var(--color-outline-variant);
+  font-family: var(--font-body);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 100ms ease-out;
+}
+
+.salary-grades__row:first-child {
+  border-top: 0;
+}
+
+.salary-grades__row:hover {
+  background: var(--color-surface-container-low);
+}
+
+.salary-grades__row--active,
+.salary-grades__row--active:hover {
+  background: var(--color-secondary-container);
+}
+
+.salary-grades__row:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+}
+
+.salary-grades__identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.salary-grades__code {
+  padding: 2px 8px;
+  background: var(--color-surface-container);
+  color: var(--color-on-surface);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.salary-grades__row--active .salary-grades__code {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.salary-grades__name {
+  overflow: hidden;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.salary-grades__count {
+  flex-shrink: 0;
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}

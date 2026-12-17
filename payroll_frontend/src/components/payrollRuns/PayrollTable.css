@@ -1,0 +1,95 @@
+.payroll-table-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.payroll-table-section__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.payroll-table-section__title {
+  color: var(--color-on-surface);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.payroll-table-section__caption {
+  color: var(--color-on-surface-variant);
+  font-size: 13px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.payroll-table-card {
+  overflow: hidden;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.payroll-table-card .ant-table-thead > tr > th {
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.payroll-table-card .ant-table-tbody > tr > td {
+  padding-block: 12px;
+}
+
+.payroll-table__employee {
+  color: var(--color-on-surface);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.payroll-table__amount {
+  color: var(--color-on-surface);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.payroll-table__amount--muted {
+  color: var(--color-on-surface-variant);
+}
+
+.payroll-table__amount--primary {
+  color: var(--color-primary);
+}
+
+.payroll-table__amount--danger {
+  color: var(--color-error);
+}
+
+.payroll-table__year {
+  color: var(--color-on-surface-variant);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.payroll-table__month {
+  color: var(--color-on-surface-variant);
+  font-size: 14px;
+}
+
+.payroll-table-card .ant-table-pagination.ant-pagination {
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--color-surface-container-low);
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+.payroll-table-card .ant-table-empty .ant-table-cell {
+  padding-block: 40px;
+}

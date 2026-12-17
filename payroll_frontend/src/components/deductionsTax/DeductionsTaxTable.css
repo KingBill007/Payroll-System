@@ -1,0 +1,71 @@
+.dt-table-card {
+  overflow: hidden;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.dt-table-card .ant-table-thead > tr > th {
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.dt-table-card .ant-table-tbody > tr > td {
+  padding-block: 14px;
+}
+
+.dt-table__name {
+  color: var(--color-on-surface);
+  font-size: 14px;
+}
+
+.dt-table__code {
+  color: var(--color-on-surface-variant);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dt-table__method {
+  color: var(--color-on-surface);
+  font-size: 14px;
+}
+
+.dt-table__amount {
+  color: var(--color-on-surface);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dt-table__amount--primary {
+  color: var(--color-primary);
+}
+
+.dt-table__grades {
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dt-table__grades--empty {
+  color: var(--color-on-surface-variant);
+}
+
+.dt-table-card .ant-table-pagination.ant-pagination {
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--color-surface-container-low);
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+.dt-table-card .ant-table-empty .ant-table-cell {
+  padding-block: 40px;
+}

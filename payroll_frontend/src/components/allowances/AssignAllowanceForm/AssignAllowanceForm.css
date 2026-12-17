@@ -1,0 +1,46 @@
+.assign-allowance-card {
+  padding: 20px;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.assign-allowance-card__title {
+  margin-bottom: 16px;
+  color: var(--color-on-surface);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.assign-allowance-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: end;
+}
+
+.assign-allowance-form .ant-form-item {
+  margin-bottom: 0;
+}
+
+.assign-allowance-form__number {
+  width: 100%;
+}
+
+.assign-allowance-form__submit {
+  height: 38px;
+}
+
+@media (min-width: 640px) {
+  .assign-allowance-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .assign-allowance-form {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}

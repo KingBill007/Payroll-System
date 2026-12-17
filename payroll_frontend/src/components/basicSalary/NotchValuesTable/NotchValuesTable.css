@@ -1,0 +1,46 @@
+.notch-table-card {
+  overflow: hidden;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+}
+
+.notch-table-card .ant-table {
+  background: transparent;
+}
+
+.notch-table-card .ant-table-thead > tr > th {
+  color: var(--color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.notch-table-card .ant-table-tbody > tr > td {
+  padding-block: 10px;
+}
+
+.notch-table__notch {
+  color: var(--color-on-surface);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.notch-table__input {
+  width: 176px;
+}
+
+.notch-table__update.ant-btn {
+  color: var(--color-on-surface);
+}
+
+.notch-table__update--saved.ant-btn {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.notch-table-card .ant-table-empty .ant-table-cell {
+  padding-block: 32px;
+}

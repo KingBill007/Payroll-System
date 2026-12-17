@@ -1,0 +1,114 @@
+.dt-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dt-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dt-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.dt-card__title {
+  color: var(--color-on-surface);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.dt-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.dt-form .ant-form-item {
+  margin-bottom: 0;
+}
+
+.dt-form__span-2 {
+  grid-column: 1 / -1;
+}
+
+.dt-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  grid-column: 1 / -1;
+  padding-top: 4px;
+}
+
+.dt-form__actions .ant-btn {
+  height: 38px;
+}
+
+.dt-form__number {
+  width: 100%;
+}
+
+.dt-form--inline {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+}
+
+.dt-form--inline .dt-form__actions {
+  grid-column: auto;
+  padding-top: 0;
+}
+
+.dt-form--paye {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  align-items: end;
+}
+
+.dt-form--paye .dt-form__actions {
+  grid-column: auto;
+  padding-top: 0;
+}
+
+@media (max-width: 1024px) {
+  .dt-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dt-form--paye {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dt-form--paye .dt-form__actions {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .dt-form,
+  .dt-form--inline,
+  .dt-form--paye {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dt-form__span-2,
+  .dt-form__actions,
+  .dt-form--paye .dt-form__actions {
+    grid-column: auto;
+  }
+
+  .dt-form__actions {
+    justify-content: stretch;
+  }
+
+  .dt-form__actions .ant-btn {
+    width: 100%;
+  }
+}
